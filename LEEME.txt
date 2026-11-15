@@ -1,0 +1,69 @@
+==============================================================================
+  IWATOBI PENGUIN ROCKY x HOPPER 2 (PlayStation, Japón, SLPS-01283)
+  Traducción al español — versión 1.0 (noviembre 2026)
+==============================================================================
+
+Este paquete NO incluye el juego. Necesitas tu propia copia japonesa, en
+imagen BIN/CUE o en EBOOT.PBP (conversión PopStation sin cifrar).
+
+QUÉ ESTÁ TRADUCIDO
+  - Menús, opciones, Cine y todas las pantallas de sistema (carga, guardar,
+    continuar, avisos de tarjeta de memoria y de CD).
+  - Las 40 pantallas de instrucciones («CÓMO JUGAR») de los 14 minijuegos.
+  - Rótulos de partida (RONDA, ¿LISTOS?, ¡YA!, ¡BIEN!, ¡FALLO!...), resultados,
+    clasificación y marcadores (Faltan, Vidas, pts...).
+  - Cartel final «¡HAS GANADO!» y los 8 rótulos de los vídeos de la historia.
+  Se mantienen en japonés los logos «Normal モード» y «Love² モード».
+  Las voces de los vídeos siguen en japonés (no tienen subtítulos).
+
+------------------------------------------------------------------------------
+1) SI TIENES EL JUEGO EN BIN/CUE  (emuladores: DuckStation, RetroArch...)
+------------------------------------------------------------------------------
+  Opción A — script (recomendado, solo necesita Python 3; en Mac ya viene):
+    python3 aplicar_parche_v1.0.py "Iwatobi Penguin - Rocky x Hopper 2 (Japan).bin"
+  Funciona con una imagen de un solo archivo o con el archivo de la PISTA 1
+  (datos) de un volcado separado por pistas. Comprueba que tu imagen es la
+  correcta, crea una copia con «(ES v1.0)» en el nombre y no toca el original.
+  - Imagen de un solo archivo: usa el .cue incluido
+    «Iwatobi Penguin - Rocky x Hopper 2 (Japan) (ES v1.0).cue».
+  - Volcado por pistas: edita tu .cue y cambia el nombre de la pista 1 por el
+    del nuevo archivo «... (ES v1.0).bin».
+
+  Opción B — xdelta (Iwatobi2_ES_v1.0.xdelta), con cualquier aplicador xdelta3.
+  Solo vale para la imagen de un solo archivo con este MD5:
+    original:   c5553dad1089b69271cc8110a559a79b
+    resultado:  109011478c014f36c74c2d418d69e486
+
+------------------------------------------------------------------------------
+2) SI TIENES EL JUEGO EN EBOOT.PBP  (PSP o emuladores que lo abren)
+------------------------------------------------------------------------------
+  a. Extrae el disco:
+       python3 extraer_bin_de_eboot.py EBOOT.PBP "Iwatobi Penguin - Rocky x Hopper 2 (Japan).bin"
+  b. Aplica el parche (paso 1, opción A).
+  c. Crea el EBOOT en español a partir de tu EBOOT original:
+       python3 crear_eboot.py EBOOT.PBP "Iwatobi Penguin - Rocky x Hopper 2 (Japan) (ES v1.0).bin" EBOOT_ES.PBP
+  d. En la tarjeta de memoria de la PSP: ms0:/PSP/GAME/IWATOBI2_ES/EBOOT.PBP
+     (renombra EBOOT_ES.PBP a EBOOT.PBP).
+  Los EBOOT de PSN (cifrados) no son compatibles con estos scripts.
+
+------------------------------------------------------------------------------
+NOTAS
+------------------------------------------------------------------------------
+  - Los estados guardados (savestates) de la versión japonesa conservan los
+    gráficos antiguos: empieza partida nueva o carga desde la tarjeta de memoria.
+  - Probado en PCSX ReARMed (BIN y EBOOT). En DuckStation y PSP real, según
+    los informes de los jugadores.
+
+CONTENIDO DEL PAQUETE
+  aplicar_parche_v1.0.py     Aplicador del parche (Python 3)
+  Iwatobi2_ES_v1.0.xdelta    Parche en formato xdelta3
+  *.cue                      CUE original y CUE para la versión traducida
+  extraer_bin_de_eboot.py    EBOOT (PopStation) → BIN
+  crear_eboot.py             BIN en español → EBOOT para PSP
+  glosario_v1.0.csv          Glosario final (186 entradas)
+  historial_proyecto.csv     Historial detallado del proyecto
+  resumen_proyecto.csv       Cifras del proyecto
+  capturas/                  Capturas de la traducción
+
+Los CSV usan «;» como separador y UTF-8 (se abren directamente en Excel o Numbers).
+==============================================================================

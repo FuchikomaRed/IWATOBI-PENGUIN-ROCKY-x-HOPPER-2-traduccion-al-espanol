@@ -1,6 +1,7 @@
 ==============================================================================
   IWATOBI PENGUIN ROCKY x HOPPER 2 (PlayStation, Japón, SLPS-01283)
   Traducción al español — versión 1.0 (noviembre 2026)
+  Se han utilizado herramientas de IA.
 ==============================================================================
 
 Este paquete NO incluye el juego. Necesitas tu propia copia japonesa, en
